@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Ambientes virtuais
+.venv/
+venv/
+
+# Testes e cobertura
+.pytest_cache/
+htmlcov/
+coverage.xml
+
+# Ferramentas
+.ruff_cache/
+.mypy_cache/
+
+# Ambiente
+.env
