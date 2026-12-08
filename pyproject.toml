@@ -1,9 +1,10 @@
 [project]
 name = "fast-zero"
-version = "0.1.0"
+version = "0.2.0"
 description = ""
 authors = [
     {name = "lMario09",email = "luismariomleal@gmail.com"}
+    {name = "Kkrloz",email = "carlosed.ribeiro2905@gmail.com"}
 ]
 readme = "README.md"
 requires-python = ">=3.14"
